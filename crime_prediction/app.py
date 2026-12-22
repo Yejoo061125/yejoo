@@ -104,6 +104,26 @@ def feature2(data, model):
     print("인구수 등이 반영되지 않아 이 차이로 지역의 안전도를 판단할 수 없습니다.")
 
 
+def feature3(data, model):
+    region = select_region(data)
+    if region is None:
+        return
+    crime = select_crime(data)
+    if crime is None:
+        return
+    predicted, last, earlier = forecast(data, model, region, *crime)
+    difference = predicted - last
+    print(f"\n[{region} / {crime[1]} / 발생 건수 증감 예측]")
+    print(f"2024년 실제: {earlier:,}건")
+    print(f"2025년 실제: {last:,}건")
+    print(f"{YEAR}년 예상: 약 {predicted:,.0f}건")
+    print(f"2025년 대비 예상 증감: {difference:+,.0f}건")
+    if last == 0:
+        print("2025년 발생 건수가 0이므로 증감률(%)을 계산할 수 없습니다.")
+    else:
+        print(f"예상 증감률: {difference / last * 100:+.1f}%")
+
+
 def main():
     if not DATA_PATH.is_file() or not MODEL_PATH.is_file():
         print("병합 CSV 또는 모델 파일이 없습니다. 같은 프로젝트 폴더에서 train.py를 먼저 실행하세요.")
@@ -116,12 +136,13 @@ def main():
         print("\n===== 메뉴 =====")
         print("1. 지역별 범죄 발생 건수 예측")
         print("2. 두 지역의 예상 발생 건수 비교")
+        print("3. 전년 대비 발생 건수 증감률 예측")
         print("0. 종료")
         choice = input("메뉴 번호: ").strip()
         if choice == "0":
             print("프로그램을 종료합니다.")
             break
-        actions = {"1": feature1, "2": feature2}
+        actions = {"1": feature1, "2": feature2, "3": feature3}
         if choice not in actions:
             print("올바른 메뉴 번호를 입력해 주세요.")
             continue
