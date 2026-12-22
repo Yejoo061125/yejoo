@@ -1,0 +1,36 @@
+﻿model,parameters,R2,MAE,RMSE
+Linear Regression,"{""fit_intercept"": true}",0.9727945215901541,79.8199969020616,399.98622221055
+Linear Regression,"{""fit_intercept"": false}",0.9727818027655658,78.09602821601749,400.07971000119807
+Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9559246650514994,85.46130030959752,509.11355366589464
+Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 3}",0.9174041517483152,90.59794143258296,696.940908538011
+Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 10}",0.76567198279276,116.14334308065061,1173.8942008775948
+Decision Tree,"{""max_depth"": 4, ""min_samples_leaf"": 1}",0.9521210738733377,122.32991033317849,530.6266387871872
+Decision Tree,"{""max_depth"": 4, ""min_samples_leaf"": 3}",0.9139192342063929,127.1238731814757,711.4918165695864
+Decision Tree,"{""max_depth"": 4, ""min_samples_leaf"": 10}",0.7627511447115985,152.71482777383898,1181.1876870912797
+Decision Tree,"{""max_depth"": 8, ""min_samples_leaf"": 1}",0.9593473978130324,83.17908440170675,488.9461416624377
+Decision Tree,"{""max_depth"": 8, ""min_samples_leaf"": 3}",0.9178483788738813,89.22073205114604,695.0641951890249
+Decision Tree,"{""max_depth"": 8, ""min_samples_leaf"": 10}",0.7657220942192511,116.18808090558224,1173.7686745769504
+Decision Tree,"{""max_depth"": 12, ""min_samples_leaf"": 1}",0.9576425273599865,82.7083113717786,499.09344713526184
+Decision Tree,"{""max_depth"": 12, ""min_samples_leaf"": 3}",0.9174088965996566,89.89958934337254,696.9208898048155
+Decision Tree,"{""max_depth"": 12, ""min_samples_leaf"": 10}",0.7656958167178826,115.65235060521636,1173.8344999116343
+Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9424335058387783,77.44088235294119,581.8375408879463
+Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 3}",0.8792245216436093,89.23517707307202,842.7644962093559
+Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 8}",0.7643693176942006,108.52561578261238,1177.1526068901896
+Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",0.9419461358306879,79.40886076350196,584.2953291145843
+Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 3}",0.8785195857829549,90.27998994246865,845.2204191703049
+Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 8}",0.764367217889685,108.8720530694579,1177.1578519304971
+Random Forest,"{""max_depth"": 16, ""min_samples_leaf"": 1}",0.9449308895595803,76.72737768489915,569.0767975854193
+Random Forest,"{""max_depth"": 16, ""min_samples_leaf"": 3}",0.8803168459686865,88.67533289748236,838.9447510473417
+Random Forest,"{""max_depth"": 16, ""min_samples_leaf"": 8}",0.7645266993281644,108.39970857470855,1176.7594213675277
+Gradient Boosting,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 100}",0.9611634823553492,84.73067773462503,477.899954163429
+Gradient Boosting,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 200}",0.9638325451694765,75.34218658365604,461.1856889020596
+Gradient Boosting,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 100}",0.9621298831024641,79.19636483696895,471.9165097550488
+Gradient Boosting,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 200}",0.9635323589927269,73.73072029107709,463.0956310397039
+Gradient Boosting,"{""learning_rate"": 0.05, ""max_depth"": 5, ""n_estimators"": 100}",0.9624810143533631,76.66092522780713,469.72361279687965
+Gradient Boosting,"{""learning_rate"": 0.05, ""max_depth"": 5, ""n_estimators"": 200}",0.9629918711530859,75.16536244480938,466.51478488788587
+Gradient Boosting,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 100}",0.9616884412339688,76.48790387387662,474.65904321096696
+Gradient Boosting,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 200}",0.9622176358398724,75.75809677060161,471.36942954024295
+Gradient Boosting,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100}",0.9636393162167868,73.83276499396531,462.4160176445054
+Gradient Boosting,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 200}",0.9635859410349444,74.56080089112115,462.7552919013302
+Gradient Boosting,"{""learning_rate"": 0.1, ""max_depth"": 5, ""n_estimators"": 100}",0.9633801657730557,74.80821352162765,464.0609612788311
+Gradient Boosting,"{""learning_rate"": 0.1, ""max_depth"": 5, ""n_estimators"": 200}",0.9633053374066868,75.0441605988356,464.5348465841201

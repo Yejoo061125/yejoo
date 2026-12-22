@@ -9,3 +9,4 @@ X = pd.get_dummies(X)
 
 print(X.head())
 print(y.head())
+
