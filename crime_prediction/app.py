@@ -85,6 +85,25 @@ def feature1(data, model):
     print(f"{YEAR}년 예상: 약 {predicted:,.0f}건 (모델 예측값)")
 
 
+def feature2(data, model):
+    first = select_region(data)
+    if first is None:
+        return
+    second = select_region(data, exclude=first)
+    if second is None:
+        return
+    crime = select_crime(data)
+    if crime is None:
+        return
+    a, *_ = forecast(data, model, first, *crime)
+    b, *_ = forecast(data, model, second, *crime)
+    print(f"\n[{YEAR}년 {crime[1]} 예상 발생 건수 비교]")
+    print(f"{first}: 약 {a:,.0f}건")
+    print(f"{second}: 약 {b:,.0f}건")
+    print(f"예측 건수 차이: 약 {abs(a-b):,.0f}건")
+    print("인구수 등이 반영되지 않아 이 차이로 지역의 안전도를 판단할 수 없습니다.")
+
+
 def main():
     if not DATA_PATH.is_file() or not MODEL_PATH.is_file():
         print("병합 CSV 또는 모델 파일이 없습니다. 같은 프로젝트 폴더에서 train.py를 먼저 실행하세요.")
@@ -96,12 +115,13 @@ def main():
     while True:
         print("\n===== 메뉴 =====")
         print("1. 지역별 범죄 발생 건수 예측")
+        print("2. 두 지역의 예상 발생 건수 비교")
         print("0. 종료")
         choice = input("메뉴 번호: ").strip()
         if choice == "0":
             print("프로그램을 종료합니다.")
             break
-        actions = {"1": feature1}
+        actions = {"1": feature1, "2": feature2}
         if choice not in actions:
             print("올바른 메뉴 번호를 입력해 주세요.")
             continue
